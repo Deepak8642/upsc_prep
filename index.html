@@ -265,8 +265,8 @@ const MONTHS=[
 {id:"2027-06",n:"June 2027 onward",f:"Mains pivot (if you clear Prelims)",g:["Daily answer writing, GS1 to GS4","Choose and start optional subject","Join Mains test series","Essay practice 2 a week"]}];
 const QUOTES=["Consistency beats intensity.","Revision is where marks are made.","One focused day beats five scattered ones.","Do today's list. Tomorrow will follow.","Write the answer. Reading is not enough."];
 /* ---------- state ---------- */
-const D=()=>({prelims:"2027-05-24",start:"2026-12-20",remind:"06:00",books:{},days:{},months:{},mocks:[],revs:[],goal:7});
-let S;try{S=Object.assign(D(),JSON.parse(localStorage.getItem("upsc27")||"{}"))}catch(e){S=D()}
+const D=()=>({prelims:"2027-05-20",start:"2026-12-20",remind:"06:00",books:{},days:{},months:{},mocks:[],revs:[],goal:7});
+let S;try{S=Object.assign(D(),JSON.parse(localStorage.getItem("upsc27")||"{}"));if(S.prelims==="2027-05-24"){S.prelims="2027-05-20";localStorage.setItem("upsc27",JSON.stringify(S))}}catch(e){S=D()}
 let LK="upsc27",sb=null,user=null,tm,mode="in";
 const CFG=window.UPSC_CONFIG||{};
 const setSync=t=>{const e=document.getElementById("sync");if(e)e.textContent=t};
